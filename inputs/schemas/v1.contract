@@ -1,0 +1,3 @@
+package lab.events version 1
+record Measurement @id(10) { 1 sample: text; 2 value: decimal?; 3 unit: text; }
+union Event @id(20) { 1 measured: Measurement; }

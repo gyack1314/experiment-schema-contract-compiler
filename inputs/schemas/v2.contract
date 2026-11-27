@@ -1,0 +1,5 @@
+package lab.events version 2
+record Measurement @id(10) { 1 sample: text; 2 value: decimal?; 3 unit: text; 4 quality: Quality = unknown; }
+enum Quality @id(11) { 1 good; 2 suspect; 3 unknown; }
+union Event @id(20) { 1 measured: Measurement; 2 cancelled: Cancellation; }
+record Cancellation @id(12) { 1 sample: text; 2 reason: text; }

@@ -1,0 +1,10 @@
+[
+  {
+    "release": "r2",
+    "schema": 2,
+    "sources": [
+      "schemas/v2.contract"
+    ],
+    "generated": []
+  }
+]

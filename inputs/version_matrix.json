@@ -1,0 +1,41 @@
+{
+  "producers": {
+    "station-old": [
+      1
+    ],
+    "station-new": [
+      2,
+      3
+    ]
+  },
+  "consumers": {
+    "archive": [
+      1,
+      2,
+      3
+    ],
+    "dashboard": [
+      2
+    ],
+    "review": [
+      3
+    ]
+  },
+  "migrations": [
+    {
+      "from": 1,
+      "to": 2,
+      "catalog": null
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "catalog": "units-v4"
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "catalog": "units-v3"
+    }
+  ]
+}

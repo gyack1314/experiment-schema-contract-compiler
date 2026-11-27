@@ -1,0 +1,6 @@
+package lab.events version 3
+record Reading @id(10) { 1 sample: text; 5 magnitude: decimal?; 6 quantity: text; 4 quality: Quality = unknown; }
+enum Quality @id(11) { 1 good; 2 suspect; 3 unknown; }
+union Event @id(20) { 1 measured: Reading; 2 cancelled: Cancellation; 7 ranged: RangeReading; }
+record Cancellation @id(12) { 1 sample: text; 2 reason: text; }
+record RangeReading @id(13) { 1 sample: text; 2 low: decimal; 3 high: decimal; 6 quantity: text; }
